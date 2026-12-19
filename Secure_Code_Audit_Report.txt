@@ -1,0 +1,11 @@
+SECURECODE INSPECTOR
+PYTHON SECURITY AUDIT REPORT
+=======================================================
+File: 2. sample_secure.py
+Date: 19-12-2026 23:17:47
+Total Findings: 0
+=======================================================
+
+RESULT: No findings were reported by Bandit.
+
+NOTE: This result does not guarantee that the file is completely secure. Static analysis may not detect every security issue.

@@ -1,0 +1,53 @@
+SECURECODE INSPECTOR
+PYTHON SECURITY AUDIT REPORT
+=======================================================
+File: 1. sample_vulnerable.py
+Date: 19-12-2026 23:15:12
+Total Findings: 5
+=======================================================
+
+FINDING 1
+----------------------------------------
+ID: B404
+Severity: LOW
+Issue: Consider possible security implications associated with the subprocess module.
+Line: 9
+Confidence: HIGH
+Recommendation: Review subprocess usage and ensure commands and inputs are trusted.
+
+FINDING 2
+----------------------------------------
+ID: B105
+Severity: LOW
+Issue: Possible hardcoded password: 'demo-password-123'
+Line: 12
+Confidence: MEDIUM
+Recommendation: Avoid hardcoding passwords or secret values. Use secure environment variables or a secrets manager.
+
+FINDING 3
+----------------------------------------
+ID: B307
+Severity: MEDIUM
+Issue: Use of possibly insecure function - consider using safer ast.literal_eval.
+Line: 16
+Confidence: HIGH
+Recommendation: Avoid eval(). Use safer alternatives such as literal_eval() when appropriate.
+
+FINDING 4
+----------------------------------------
+ID: B602
+Severity: HIGH
+Issue: subprocess call with shell=True identified, security issue.
+Line: 23
+Confidence: HIGH
+Recommendation: Avoid shell execution with untrusted input. Prefer subprocess calls with argument lists.
+
+FINDING 5
+----------------------------------------
+ID: B105
+Severity: LOW
+Issue: Possible hardcoded password: 'sample-database-secret'
+Line: 30
+Confidence: MEDIUM
+Recommendation: Avoid hardcoding passwords or secret values. Use secure environment variables or a secrets manager.
+
